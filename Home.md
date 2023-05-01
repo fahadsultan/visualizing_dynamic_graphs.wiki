@@ -1,9 +1,7 @@
 
 * **[Summer 2023 Schedule](https://docs.google.com/spreadsheets/d/1hOnd1w6KSQm9qNJdCEtS7_qRstEvPPwUn2E5MLIlmoU/edit?usp=sharing)**
 
-* **[Slides](https://docs.google.com/presentation/d/1t9RrW55IsRl2IIIbhzZG-eNaIMMbDAaiB200gxElqUU/edit?usp=sharing)**
-
-* 3 Big Steps: 
+* Breakdown into 3 Subproblems: 
 
   1. Adapting Parallel Coordinate Visualizations for Dynamic Networks
 
@@ -11,6 +9,8 @@
 
   3. Declutter using Hierarchical Edge Bundling
  
+* **[Slides](https://docs.google.com/presentation/d/1t9RrW55IsRl2IIIbhzZG-eNaIMMbDAaiB200gxElqUU/edit?usp=sharing)**
+
 * **[Pilot Data](https://snap.stanford.edu/data/email-Eu-core-temporal.html)**
 
 * Parallel Coordinates Code
