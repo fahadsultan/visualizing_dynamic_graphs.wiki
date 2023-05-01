@@ -11,3 +11,11 @@
 
    * [Example(s) 2](https://syntagmatic.github.io/parallel-coordinates/)
    
+* Learning Pandas 
+
+   * [W3Schools](https://www.w3schools.com/python/pandas/default.asp)
+
+   * [Python for Data Analysis book](https://bedford-computing.co.uk/learning/wp-content/uploads/2015/10/Python-for-Data-Analysis.pdf)
+
+   * [PyCon 2015 video](https://youtu.be/5JnMutdy6Fw)
+
