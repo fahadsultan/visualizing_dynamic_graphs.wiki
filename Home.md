@@ -8,5 +8,6 @@
 * Parallel Coordinates Code
 
    * [Example 1](https://observablehq.com/@d3/parallel-coordinates)
-   * [Examples](https://syntagmatic.github.io/parallel-coordinates/)
+
+   * [Example(s) 2](https://syntagmatic.github.io/parallel-coordinates/)
    
