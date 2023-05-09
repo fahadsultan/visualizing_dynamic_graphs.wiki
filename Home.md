@@ -19,7 +19,11 @@
 
 * Learning **HTML**
 
-   * [HTML - Javascript](https://www.w3schools.com/html/default.asp)
+   * [HTML - W3Schools](https://www.w3schools.com/html/default.asp)
+
+* Learning **CSS**
+
+   * [CSS - W3Schools](https://www.w3schools.com/css/default.asp)
    
 * Learning **Pandas** 
 
