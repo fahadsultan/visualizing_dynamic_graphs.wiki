@@ -37,12 +37,15 @@
 
    * [Mozilla](https://developer.mozilla.org/en-US/docs/Learn)
 
+* D3.js
+
+   * [Tutorial](https://observablehq.com/@d3/learn-d3?collection=@d3/learn-d3)
+
 * Parallel Coordinates Code
 
    * [Example 1](https://observablehq.com/@d3/parallel-coordinates)
 
    * [Example(s) 2](https://syntagmatic.github.io/parallel-coordinates/)
-
 
 
 
