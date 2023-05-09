@@ -33,6 +33,10 @@
 
    * [PyCon 2015 video](https://youtu.be/5JnMutdy6Fw)
 
+* **Overall Web development tutorial** 
+
+   * [Mozilla](https://developer.mozilla.org/en-US/docs/Learn)
+
 * Parallel Coordinates Code
 
    * [Example 1](https://observablehq.com/@d3/parallel-coordinates)
