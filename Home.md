@@ -21,6 +21,7 @@
 * Learning **HTML**
 
    * [HTML - W3Schools](https://www.w3schools.com/html/default.asp)
+
 https://www.youtube.com/@WebDevSimplified
 
 * Learning **CSS**
