@@ -1,7 +1,3 @@
-* [Overleaf Link](https://www.overleaf.com/read/qpqmscsvxdfh)
-
-* **[Summer 2023 Schedule](https://docs.google.com/spreadsheets/d/1hOnd1w6KSQm9qNJdCEtS7_qRstEvPPwUn2E5MLIlmoU/edit?usp=sharing)**
-
 * Breakdown into 3 Subproblems: 
 
   1. Adapting Parallel Coordinate Visualizations for Dynamic Networks
@@ -13,6 +9,8 @@
 * **[Slides](https://docs.google.com/presentation/d/1t9RrW55IsRl2IIIbhzZG-eNaIMMbDAaiB200gxElqUU/edit?usp=sharing)**
 
 * **[Pilot Data](https://snap.stanford.edu/data/email-Eu-core-temporal.html)**
+
+# Web Stuff 
 
 * Learning **Javascript**
 
@@ -27,7 +25,9 @@ https://www.youtube.com/@WebDevSimplified
 * Learning **CSS**
 
    * [CSS - W3Schools](https://www.w3schools.com/css/default.asp)
-   
+ 
+# Data Analysis 
+
 * Learning **Pandas** 
 
    * [Pandas - W3Schools](https://www.w3schools.com/python/pandas/default.asp)
@@ -39,6 +39,8 @@ https://www.youtube.com/@WebDevSimplified
 * **Overall Web development tutorial** 
 
    * [Mozilla](https://developer.mozilla.org/en-US/docs/Learn)
+
+# Data Visualization 
 
 * D3.js
 
